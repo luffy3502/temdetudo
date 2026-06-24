@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Supermercado Tem de Tudo: ofertas, açougue, hortifruti, frango vivo e abatido, varejo, atacado e compras pelo WhatsApp.">
+  <meta name="theme-color" content="#1238bf">
+  <title>Supermercado Tem de Tudo | Loja Virtual e Ofertas</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="top-strip">
+      <span>5% de desconto à vista acima de R$50</span>
+      <span>Varejo e atacado</span>
+      <a href="https://api.whatsapp.com/send/?phone=5575988667053&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">Pedidos: (75) 98866-7053</a>
+    </div>
+
+    <nav class="navbar" aria-label="Menu principal">
+      <a class="brand" href="#inicio" aria-label="Supermercado Tem de Tudo">
+        <span class="brand-mark">tt</span>
+        <span class="brand-text">
+          <small>supermercado</small>
+          <strong><span>tem</span>de<span>tudo</span></strong>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <div class="nav-links">
+        <a href="#inicio">Início</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#loja">Loja Virtual</a>
+        <a href="#acougue">Açougue</a>
+        <a href="#hortifruti">Hortifruti</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="cart-button" type="button" data-open-cart aria-label="Abrir carrinho">
+          <i data-lucide="shopping-cart"></i>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+        <a class="whatsapp-button" href="https://api.whatsapp.com/send/?phone=5575988667053&text&type=phone_number&app_absent=0" target="_blank" rel="noopener">
+          <i data-lucide="message-circle"></i>
+          WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1800&q=85" alt="">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <span class="eyebrow">Supermercado & Abatedouro</span>
+        <h1>TEM DE TUDO PARA SUA CASA E SUA FAMÍLIA</h1>
+        <p>Qualidade, economia, variedade e atendimento de confiança para você comprar sem sair de casa.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#ofertas">Ver Ofertas</a>
+          <a class="secondary-button" href="#loja">Comprar Agora</a>
+          <a class="ghost-button" href="https://api.whatsapp.com/send/?phone=5575988667053&text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido.&type=phone_number&app_absent=0" target="_blank" rel="noopener">
+            <i data-lucide="message-circle"></i>
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="hero-panel reveal">
+        <strong>Entrega rápida</strong>
+        <span>Ofertas diárias, frescor e pedido pelo WhatsApp.</span>
+      </div>
+    </section>
+
+    <section class="highlights section-shell">
+      <div class="highlight-grid">
+        <article><i data-lucide="badge-percent"></i><span>5% de desconto à vista acima de R$50</span></article>
+        <article><i data-lucide="store"></i><span>Varejo e atacado</span></article>
+        <article><i data-lucide="drumstick"></i><span>Frango vivo e abatido</span></article>
+        <article><i data-lucide="leaf"></i><span>Produtos frescos diariamente</span></article>
+        <article><i data-lucide="truck"></i><span>Entrega rápida</span></article>
+        <article><i data-lucide="messages-square"></i><span>Atendimento pelo WhatsApp</span></article>
+      </div>
+    </section>
+
+    <section class="section-shell split-section" id="ofertas">
+      <div class="section-heading">
+        <span class="eyebrow">Economia todo dia</span>
+        <h2>Ofertas em destaque</h2>
+        <p>Produtos fictícios para demonstração, prontos para integração futura com estoque, PIX, cartão e delivery.</p>
+      </div>
+      <div class="product-grid offers-grid" data-offers></div>
+    </section>
+
+    <section class="store-section" id="loja">
+      <div class="section-shell">
+        <div class="section-heading">
+          <span class="eyebrow">Loja virtual</span>
+          <h2>Compre por categoria</h2>
+          <p>Mercearia, açougue, frango, hortifruti, padaria, bebidas, limpeza e mais.</p>
+        </div>
+        <div class="category-tabs" data-categories></div>
+        <div class="product-grid" data-products></div>
+      </div>
+    </section>
+
+    <section class="butcher-section" id="acougue">
+      <div class="section-shell butcher-layout">
+        <div class="butcher-copy reveal">
+          <span class="eyebrow">Açougue e abatedouro</span>
+          <h2>Frango vivo, frango abatido e atendimento para atacado</h2>
+          <p>Qualidade, procedência, economia e atendimento próximo para comerciantes e famílias.</p>
+          <div class="benefit-list">
+            <span><i data-lucide="check"></i> Qualidade</span>
+            <span><i data-lucide="check"></i> Procedência</span>
+            <span><i data-lucide="check"></i> Economia</span>
+            <span><i data-lucide="check"></i> Varejo e atacado</span>
+          </div>
+        </div>
+        <div class="butcher-cards reveal">
+          <article>
+            <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=900&q=80" alt="Cortes de frango frescos">
+            <h3>Frango Abatido</h3>
+            <p>Cortes selecionados e frescos para a semana render mais.</p>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=900&q=80" alt="Carnes frescas no açougue">
+            <h3>Açougue</h3>
+            <p>Atendimento cuidadoso e opções para compras maiores.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="produce-section" id="hortifruti">
+      <div class="section-shell produce-layout">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=85" alt="Verduras, legumes e frutas frescas">
+        <div>
+          <span class="eyebrow">Hortifruti</span>
+          <h2>Frescor no carrinho todos os dias</h2>
+          <p>Frutas, verduras e legumes selecionados para deixar a mesa mais colorida, saudável e econômica.</p>
+          <a class="primary-button" href="#loja">Ver hortifruti</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell about-section" id="sobre">
+      <div class="about-copy reveal">
+        <span class="eyebrow">Sobre o Tem de Tudo</span>
+        <h2>Tradição, preço justo e atendimento próximo</h2>
+        <p>O Supermercado Tem de Tudo nasceu com o propósito de oferecer qualidade, variedade e economia para toda a região. Trabalhando com produtos selecionados, atendimento próximo e preços competitivos, buscamos proporcionar a melhor experiência de compra para nossos clientes.</p>
+      </div>
+      <div class="stats">
+        <article><strong>+10</strong><span>Categorias</span></article>
+        <article><strong>5%</strong><span>À vista acima de R$50</span></article>
+        <article><strong>100%</strong><span>Pedido por WhatsApp</span></article>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="section-shell">
+        <div class="section-heading">
+          <span class="eyebrow">Avaliações</span>
+          <h2>Clientes que compram e recomendam</h2>
+        </div>
+        <div class="review-grid">
+          <article><div>★★★★★</div><p>Ótimo atendimento e entrega rápida. Sempre encontro boas ofertas.</p><strong>Mariana S.</strong></article>
+          <article><div>★★★★★</div><p>Gosto muito do açougue e do hortifruti. Tudo chega fresquinho.</p><strong>Carlos A.</strong></article>
+          <article><div>★★★★★</div><p>Peço pelo WhatsApp e a lista já vai certinha. Muito prático.</p><strong>Renata M.</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div class="section-shell contact-layout">
+        <div class="contact-copy">
+          <span class="eyebrow">Contato</span>
+          <h2>Fale com o supermercado</h2>
+          <div class="contact-list">
+            <a href="https://api.whatsapp.com/send/?phone=5575988667053&text&type=phone_number&app_absent=0" target="_blank" rel="noopener"><i data-lucide="phone"></i> WhatsApp: (75) 98866-7053</a>
+            <a href="https://www.instagram.com/temdetudosupermercado_/" target="_blank" rel="noopener"><i data-lucide="instagram"></i> @temdetudosupermercado_</a>
+            <span><i data-lucide="map-pin"></i> Endereço editável - informe rua, bairro e cidade</span>
+            <span><i data-lucide="clock"></i> Horário editável - segunda a domingo</span>
+          </div>
+        </div>
+        <div class="map-frame" aria-label="Mapa incorporado">
+          <iframe title="Mapa do Supermercado Tem de Tudo" src="https://www.google.com/maps?q=Bahia%20Brasil&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand brand-footer" href="#inicio" aria-label="Supermercado Tem de Tudo">
+        <span class="brand-mark">tt</span>
+        <span class="brand-text"><small>supermercado</small><strong><span>tem</span>de<span>tudo</span></strong></span>
+      </a>
+      <div class="footer-links">
+        <a href="#ofertas">Ofertas</a>
+        <a href="#loja">Loja Virtual</a>
+        <a href="#acougue">Açougue</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/temdetudosupermercado_/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="https://api.whatsapp.com/send/?phone=5575988667053&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+      </div>
+    </div>
+    <p>© 2026 Supermercado Tem de Tudo. Todos os direitos reservados.</p>
+  </footer>
+
+  <aside class="cart-drawer" data-cart-drawer aria-hidden="true">
+    <div class="cart-panel">
+      <div class="cart-header">
+        <div>
+          <span class="eyebrow">Carrinho</span>
+          <h2>Seu pedido</h2>
+        </div>
+        <button type="button" class="icon-button" data-close-cart aria-label="Fechar carrinho"><i data-lucide="x"></i></button>
+      </div>
+      <div class="cart-items" data-cart-items></div>
+      <div class="cart-summary">
+        <div><span>Subtotal</span><strong data-subtotal>R$ 0,00</strong></div>
+        <div><span>Total geral</span><strong data-total>R$ 0,00</strong></div>
+      </div>
+      <div class="cart-actions">
+        <button type="button" class="primary-button full" data-checkout>Finalizar Pedido</button>
+        <button type="button" class="secondary-button full" data-whatsapp-list>Enviar lista no WhatsApp</button>
+      </div>
+    </div>
+  </aside>
+
+  <dialog class="product-dialog" data-product-dialog>
+    <button type="button" class="icon-button dialog-close" data-close-product aria-label="Fechar produto"><i data-lucide="x"></i></button>
+    <div class="product-detail" data-product-detail></div>
+  </dialog>
+
+  <dialog class="checkout-dialog" data-checkout-dialog>
+    <button type="button" class="icon-button dialog-close" data-close-checkout aria-label="Fechar checkout"><i data-lucide="x"></i></button>
+    <form class="checkout-form">
+      <span class="eyebrow">Checkout demonstrativo</span>
+      <h2>Finalização de compra</h2>
+      <div class="form-grid">
+        <label>Nome<input type="text" placeholder="Seu nome"></label>
+        <label>Telefone<input type="tel" placeholder="(75) 00000-0000"></label>
+        <label class="wide">Endereço<input type="text" placeholder="Rua, número e complemento"></label>
+        <label>Bairro<input type="text" placeholder="Bairro"></label>
+        <label>Cidade<input type="text" placeholder="Cidade"></label>
+        <label>CEP<input type="text" placeholder="00000-000"></label>
+      </div>
+      <fieldset>
+        <legend>Forma de recebimento</legend>
+        <label><input type="radio" name="recebimento" checked> Retirar no supermercado</label>
+        <label><input type="radio" name="recebimento"> Entrega em domicílio</label>
+      </fieldset>
+      <fieldset>
+        <legend>Forma de pagamento</legend>
+        <label><input type="radio" name="pagamento" checked> PIX</label>
+        <label><input type="radio" name="pagamento"> Dinheiro</label>
+        <label><input type="radio" name="pagamento"> Cartão na entrega</label>
+      </fieldset>
+      <button type="button" class="primary-button full" data-whatsapp-list>Enviar pedido pelo WhatsApp</button>
+    </form>
+  </dialog>
+
+  <a class="floating-whatsapp" href="https://api.whatsapp.com/send/?phone=5575988667053&text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido.&type=phone_number&app_absent=0" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <i data-lucide="message-circle"></i>
+  </a>
+</body>
+</html>
